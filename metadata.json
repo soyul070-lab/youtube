@@ -1,0 +1,6 @@
+{
+  "name": "ORBIT — 감정과 궤도로 탐색하는 새로운 비디오 공간",
+  "description": "감정과 궤도 깊이에 따라 큐레이션된 영상을 탐색하고 감상하는 인터랙티브 비디오 아카이브 공간",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

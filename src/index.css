@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+:root {
+  --bg-deep: #06070d;
+  --glass: rgba(255, 255, 255, 0.05);
+  --glass-border: rgba(255, 255, 255, 0.12);
+  --accent-calm: #38bdf8;
+  --accent-focus: #a855f7;
+  --accent-energy: #f43f5e;
+  --accent-night: #fbbf24;
+  --text-main: #f8fafc;
+  --text-sub: #94a3b8;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: 'Pretendard', 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: var(--bg-deep);
+    color: var(--text-main);
+  }
+
+  body {
+    background-color: var(--bg-deep);
+    color: var(--text-main);
+    min-height: 100vh;
+    overflow-x: hidden;
+    background-image:
+      radial-gradient(circle at 15% 18%, rgba(56, 189, 248, 0.07) 0%, transparent 40%),
+      radial-gradient(circle at 85% 78%, rgba(168, 85, 247, 0.08) 0%, transparent 45%);
+  }
+}
+
+.font-display {
+  font-family: 'Plus Jakarta Sans', 'Pretendard', sans-serif;
+}
+
+.font-mono-tabular {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes cinemaDrift {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  50% {
+    transform: scale(1.07) translate3d(-1.2%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.animate-cinema-drift {
+  animation: cinemaDrift 22s ease-in-out infinite;
+}
+
+@keyframes subtleWave {
+  0% {
+    transform: translate3d(-4%, 0, 0) scaleY(1);
+  }
+  50% {
+    transform: translate3d(4%, -2%, 0) scaleY(1.06);
+  }
+  100% {
+    transform: translate3d(-4%, 0, 0) scaleY(1);
+  }
+}
+
+.animate-subtle-wave {
+  animation: subtleWave 14s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-cinema-drift,
+  .animate-subtle-wave {
+    animation: none !important;
+  }
+}
+
+/* Custom sleek dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #06070d;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.4);
+}
