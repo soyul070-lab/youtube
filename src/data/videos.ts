@@ -1,4 +1,10 @@
 import { CuratedJourney, MoodConfig, MoodId, OrbitRing, VideoItem } from '../types/orbit';
+import orbitCalmDawnImg from '../assets/images/orbit_calm_dawn_1796097775672.jpg';
+import orbitCalmWavesImg from '../assets/images/orbit_calm_waves_1796097776575.jpg';
+import orbitEnergyTokyoImg from '../assets/images/orbit_energy_tokyo_1796097775868.jpg';
+import orbitFocusSculptureImg from '../assets/images/orbit_focus_sculpture_1796097776778.jpg';
+import orbitFocusStudioImg from '../assets/images/orbit_focus_studio_1796097775082.jpg';
+import orbitNightJazzImg from '../assets/images/orbit_night_jazz_1796097776139.jpg';
 
 export const MOOD_CONFIGS: Record<MoodId, MoodConfig> = {
   calm: {
@@ -74,7 +80,7 @@ export const INITIAL_VIDEOS: VideoItem[] = [
       '해가 뜨기 직전 30분 동안 수면 위로 낮게 깔리는 안개와 고요한 목조 부두의 미세한 물결을 롱테이크로 담아낸 앰비언트 필름입니다.',
     directorNote:
       '카메라의 움직임을 완전히 멈추고 자연의 속도만 프레임 안에 남겼습니다. 소리의 여백이 화면의 온도를 결정합니다.',
-    imageUrl: '/src/assets/images/orbit_calm_dawn_1796097775672.jpg',
+    imageUrl: orbitCalmDawnImg,
     chapters: [
       { timeSec: 0, label: '수면 위의 첫 빛' },
       { timeSec: 120, label: '안개의 이동' },
@@ -99,7 +105,7 @@ export const INITIAL_VIDEOS: VideoItem[] = [
       '노출 콘크리트 벽면 사이로 스며드는 해 질 녘의 빛과 책상 위 나무 모형을 다루는 건축가의 집중된 손끝을 기록한 작업실 다큐멘터리입니다.',
     directorNote:
       '외부의 소음을 차단하고 연필이 종이를 스치는 소리, 조명 스위치가 켜지는 순간의 밀도에 집중했습니다.',
-    imageUrl: '/src/assets/images/orbit_focus_studio_1796097775082.jpg',
+    imageUrl: orbitFocusStudioImg,
     chapters: [
       { timeSec: 0, label: '황혼의 그림자' },
       { timeSec: 185, label: '모형과 비례' },
@@ -124,7 +130,7 @@ export const INITIAL_VIDEOS: VideoItem[] = [
       '비 내리는 자정의 횡단보도, 질주하는 차량의 붉은 미등과 그 한가운데서 균형을 깨뜨리며 도약하는 현대 무용수의 퍼포먼스 필름입니다.',
     directorNote:
       '셔터 스피드를 낮춰 도시의 속도를 빛의 선으로 남기고, 피사체의 정적인 중심과 대비시켰습니다.',
-    imageUrl: '/src/assets/images/orbit_energy_tokyo_1796097775868.jpg',
+    imageUrl: orbitEnergyTokyoImg,
     chapters: [
       { timeSec: 0, label: '빗물 위의 신호' },
       { timeSec: 88, label: '붉은 잔상' },
@@ -149,7 +155,7 @@ export const INITIAL_VIDEOS: VideoItem[] = [
       '진공관 앰프가 붉게 예열되는 소리, 유리창을 두드리는 빗방울, 그리고 도시의 야경을 배경으로 흐르는 아날로그 재즈의 10분.',
     directorNote:
       '누군가의 긴 하루가 끝나는 새벽 두 시, 말없이 곁에 놓아둘 수 있는 따뜻한 빛의 온도를 담았습니다.',
-    imageUrl: '/src/assets/images/orbit_night_jazz_1796097776139.jpg',
+    imageUrl: orbitNightJazzImg,
     chapters: [
       { timeSec: 0, label: '바늘이 닿는 순간' },
       { timeSec: 210, label: '진공관의 온도' },
@@ -174,7 +180,7 @@ export const INITIAL_VIDEOS: VideoItem[] = [
       '화산재로 이루어진 검은 해변과 반투명한 파도의 거품이 그려내는 유려한 곡선을 수직 부감 구도로 포착한 명상적 시네마입니다.',
     directorNote:
       '파도가 밀려왔다가 사라지는 7초의 주기가 화면을 보는 사람의 호흡과 자연스럽게 동기화됩니다.',
-    imageUrl: '/src/assets/images/orbit_calm_waves_1796097776575.jpg',
+    imageUrl: orbitCalmWavesImg,
     chapters: [
       { timeSec: 0, label: '검은 모래의 경계' },
       { timeSec: 140, label: '일곱 번의 밀물' },
@@ -199,7 +205,7 @@ export const INITIAL_VIDEOS: VideoItem[] = [
       '어두운 전시 공간에 매달린 투명 유리 링들이 미세한 공기의 흐름에 따라 회전하며 바닥에 만들어내는 빛의 회절 패턴을 기록했습니다.',
     directorNote:
       '기하학적인 완벽함과 빛의 우연성이 만나는 찰나를 고감도 단렌즈로 추적했습니다.',
-    imageUrl: '/src/assets/images/orbit_focus_sculpture_1796097776778.jpg',
+    imageUrl: orbitFocusSculptureImg,
     chapters: [
       { timeSec: 0, label: '중력의 중심' },
       { timeSec: 175, label: '빛의 교차점' },
