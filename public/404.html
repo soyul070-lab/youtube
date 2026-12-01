@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ORBIT — Redirecting</title>
+    <script>
+      (function () {
+        var pathSegments = window.location.pathname.split('/').filter(Boolean);
+        var base = pathSegments.length > 0 ? '/' + pathSegments[0] + '/' : '/';
+        window.location.replace(base);
+      })();
+    </script>
+  </head>
+  <body style="background:#06070d;color:#f8fafc;font-family:sans-serif;display:flex;align-items:center;justify-content:center;min-height:100vh;margin:0;">
+    <p>ORBIT 페이지로 이동 중입니다...</p>
+  </body>
+</html>
